@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatos • Larissa Montano</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="logo"><a href="index.html" class="logo-link">LM</a></h1>
+    <nav>
+      <a href="apresentacao.html">Apresentação</a>
+      <a href="projetos.html">Projetos Acadêmicos</a>
+      <a href="experiencia.html">Experiência Profissional</a>
+      <a href="contatos.html">Contatos</a>
+    </nav>
+
+    <!-- Botão do tema -->
+    <button id="temaBtn" type="button" aria-label="Alternar tema claro/escuro">
+      🌙 Modo Escuro
+    </button>
+  </header>
+
+  <main class="container contatos">
+    <h2>Entre em Contato</h2>
+    <p class="intro">
+      Se você deseja conversar sobre projetos, parcerias ou qualquer outra oportunidade, aqui estão minhas formas de contato:
+    </p>
+
+    <ul class="contatos-lista">
+      <li><strong>📞 WhatsApp:</strong> <a href="https://wa.me/5513998020438" target="_blank">+55 (13) 99802-0438</a></li>
+      <li><strong>📧 E-mail:</strong> <a href="mailto:larismontano@gmail.com">larismontano@gmail.com</a></li>
+      <li><strong>💼 LinkedIn:</strong> <a href="https://www.linkedin.com/in/larissa-montano-994b97278/" target="_blank">linkedin.com/in/larissa-montano</a></li>
+      <li><strong>📷 Instagram:</strong> <a href="https://www.instagram.com/larismontano/" target="_blank">@larismontano</a></li>
+    </ul>
+
+    <!-- ===== Formulário com validação (nome, e-mail, mensagem) ===== -->
+    <h3 style="margin-top:32px;">Ou envie uma mensagem:</h3>
+
+    <form id="form-contato" novalidate>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" placeholder="Seu nome completo" autocomplete="name">
+      <small class="erro"></small>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email">
+      <small class="erro"></small>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem"></textarea>
+      <small class="erro"></small>
+
+      <button type="submit" class="btn btn--primary">Enviar</button>
+    </form>
+
+    <p id="sucesso" style="display:none; margin-top:14px; font-weight:600;">
+      ✅ Sua mensagem foi enviada com sucesso!
+    </p>
+    <!-- ============================================================ -->
+  </main>
+
+  <footer>
+    <p>© 2025 Larissa Montano</p>
+  </footer>
+
+  <!-- JS global -->
+  <script src="script.js"></script>
+</body>
+</html>

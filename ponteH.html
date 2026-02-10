@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ponte H • Galeria</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1 class="logo"><a href="index.html" class="logo-link">LM</a></h1>
+    <nav>
+      <a href="apresentacao.html">Apresentação</a>
+      <a href="projetos.html">Projetos Acadêmicos</a>
+      <a href="experiencia.html">Experiência Profissional</a>
+      <a href="contatos.html">Contatos</a>
+    </nav>
+
+    <!-- Botão do tema -->
+    <button id="temaBtn" type="button" aria-label="Alternar tema claro/escuro">
+      🌙 Modo Escuro
+    </button>
+  </header>
+
+  <main class="container">
+
+    <header class="ponte-head">
+      <h1 class="ponte-title">Ponte H — Galeria do Projeto</h1>
+      <p class="ponte-lead">
+        Projeto para acionar um <strong>motor DC</strong> com inversão de sentido usando
+        <strong>ponte H</strong>. Requisitos: <strong>2 relés</strong> e <strong>acionamento por botão</strong>.
+        Modelamos no <strong>Tinkercad</strong>, desenhamos a <strong>PCB</strong>, roteamos trilhas e prototipamos com solda.
+      </p>
+
+      <details class="ponte-resumo">
+        <summary>Como fizemos</summary>
+        <div class="ponte-resumo__content">
+          <p>
+            Começamos simulando no Tinkercad (componentes, testes e conferência). Depois, desenhamos a placa e roteamos as trilhas,
+            cuidando para não cruzar, não formar ângulos ruins e manter espaçamentos. Em seguida, prototipagem e solda.
+          </p>
+          <p>
+            Tivemos um <strong>erro de revisão</strong> (componente invertido numa atualização), que impediu o motor de girar no protótipo final.
+            Ainda assim, recebemos uma <strong>ótima nota</strong> pelo processo e execução. Foi puxado conciliar aulas, deslocamentos,
+            fila da prototipadora e bancada de solda — mas ficamos <strong>muito orgulhosas</strong> do resultado.
+          </p>
+        </div>
+      </details>
+    </header>
+
+    <section class="galeria-ponte" aria-label="Galeria de fotos do projeto Ponte H">
+      <figure>
+        <img src="/Fotos/tinkercad 2.jpg" alt="Simulação do circuito da ponte H no Tinkercad" />
+        <figcaption>Simulação no Tinkercad — testes de acionamento e lógica.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="/Fotos/tinkercad 2.jpg" alt="Layout da PCB com posicionamento dos componentes" />
+        <figcaption>Layout da PCB — relés, bornes e botões.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="/Fotos/projeto.jpg" alt="Roteamento das trilhas da placa" />
+        <figcaption>Roteamento — sem cruzar trilhas e com espaçamentos.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="/Fotos/soldando.jpg" alt="Placa nas últimas etapas, com soldagem dos componentes" />
+        <figcaption>Últimos detalhes da placa — soldando os componentes.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="/Fotos/meninas.jpg" alt="Apresentação do projeto às professoras e professores" />
+        <figcaption>Apresentação final para a banca do curso.</figcaption>
+      </figure>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Larissa Montano</p>
+  </footer>
+
+  <!-- JS global -->
+  <script src="script.js"></script>
+</body>
+</html>
+
+</html>

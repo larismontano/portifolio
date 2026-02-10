@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projetos Acadêmicos • Larissa Montano</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1 class="logo"><a href="index.html" class="logo-link">LM</a></h1>
+    <nav>
+      <a href="apresentacao.html">Apresentação</a>
+      <a href="projetos.html">Projetos Acadêmicos</a>
+      <a href="experiencia.html">Experiência Profissional</a>
+      <a href="contatos.html">Contatos</a>
+    </nav>
+
+    <!-- Botão do tema -->
+    <button id="temaBtn" type="button" aria-label="Alternar tema claro/escuro">
+      🌙 Modo Escuro
+    </button>
+  </header>
+
+  <main class="container">
+    <section id="projetos" class="proj">
+      <header class="proj-head">
+        <h2>Projetos Acadêmicos</h2>
+        <p class="proj-intro">
+          Aqui você encontra os projetos que marcaram meu início na Engenharia da Computação.
+          Destaque para o <strong>Projeto da Casa</strong>, premiado em <strong>1º lugar geral</strong> entre
+          todas as engenharias, além de exercícios em C++ e circuitos/eletrônica.
+        </p>
+      </header>
+
+      <article class="proj-card">
+        <h3 class="proj-title">Projeto da Casa — 1º Lugar (todas as engenharias)</h3>
+
+        <ul class="proj-meta">
+          <li class="badge">Maquete residencial</li>
+          <li class="badge">MDF • Telhado em acrílico</li>
+          <li class="badge">Instalação elétrica (paralelo)</li>
+          <li class="badge">Vídeo no YouTube</li>
+        </ul>
+
+        <p class="proj-desc">
+          No meu primeiro semestre, eu e meu grupo encaramos o desafio de construir uma <strong>maquete residencial</strong>
+          seguindo medidas exatas, estrutura em MDF, telhado em acrílico e <strong>instalação elétrica funcional</strong>.
+          Fomos além dos requisitos, adicionando <em>piscina</em>, <em>jardim</em>, portas e janelas móveis, papel de parede,
+          roupa de cama e até um carro na garagem. Produzimos também um vídeo no YouTube (quase 120 curtidas) para documentar o resultado.
+        </p>
+
+        <div class="video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/GyloizHgbvc"
+            title="Projeto da Casa — Apresentação"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="media-grid">
+          <figure>
+            <img src="/Fotos/trofeu.jpg" alt="Equipe com o troféu do 1º lugar">
+            <figcaption>Entrega do prêmio — 1º lugar geral</figcaption>
+          </figure>
+          <figure>
+            <img src="/Fotos/piscina.jpg" alt="Detalhe da maquete com piscina e jardim">
+            <figcaption>Detalhes: piscina, jardim e interiores</figcaption>
+          </figure>
+          <figure>
+            <img src="/Fotos/casa.jpg" alt="Iluminação em paralelo instalada na maquete">
+            <figcaption>Elétrica em paralelo pela residência</figcaption>
+          </figure>
+        </div>
+
+        <div class="proj-note">
+          <strong>Bastidores:</strong> foram dias inteiros na faculdade, conciliando aulas noturnas.
+          Eu moro no Guarujá e levei a maquete (MDF ~70cm) atravessando o ferry até Santos — muitas viagens
+          para que tudo chegasse em segurança. Todo esse esforço foi reconhecido pelo júri técnico, que nos deu
+          o prêmio de melhor projeto entre todas as engenharias.
+        </div>
+      </article>
+
+      <div class="proj-grid">
+        <article class="proj-mini">
+          <h4>Códigos em C++ (básico)</h4>
+          <p>Pequenos exercícios de lógica e estruturas iniciais que desenvolvi nas primeiras aulas.</p>
+          <a class="btn btn--ghost" href="https://github.com/larismontano/criptografia-em-C/blob/main/criptografado.c" target="_blank" rel="noopener">Ver repositório</a>
+        </article>
+
+        <article class="proj-mini">
+          <h4>Ponte H — Eletrônica</h4>
+          <p>Montagem de ponte H para reversão de motor DC, prática de prototipagem e testes.</p>
+          <a class="btn btn--ghost" href="ponteH.html" target="_blank" rel="noopener">Ver documentação</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Larissa Montano</p>
+  </footer>
+
+  <!-- JS global (mesmo arquivo usado na Home) -->
+  <script src="script.js"></script>
+</body>
+</html>

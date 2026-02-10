@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfólio • Larissa Montano</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <div class="header-bar">
+      <!-- hamburguer -->
+      <button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button>
+
+   <!-- logo -->
+      <h1 class="logo"><a href="index.html" class="logo-link">LM</a></h1>
+
+    <!-- saudação -->
+      <p id="saudacao" class="saudacao" aria-live="polite"></p>
+      <!-- relogio -->
+      <p id="relogio" class="relogio" aria-live="polite"></p>
+
+      <!-- botão tema -->
+      <button id="temaBtn" type="button" aria-label="Alternar tema claro/escuro">🌙</button>
+    </div>
+  </header>
+
+  <!-- menu lateral (drawer) -->
+  <nav id="menu" class="menu" aria-hidden="true">
+    <button id="fecharMenu" class="fechar-menu" aria-label="Fechar menu">✕</button>
+    <a href="#apresentacao">Apresentação</a>
+    <a href="#projetos">Projetos Acadêmicos</a>
+    <a href="#experiencia">Experiência Profissional</a>
+    <a href="#contatos">Contatos</a>
+  </nav>
+
+  <!-- Fundo escurecido -->
+  <div id="backdrop" class="backdrop" hidden></div>
+
+  <main class="container">
+
+    <section class="galeria">
+      <img src="/Fotos/Jardim.jpg" alt="Jardim">
+      <img src="/Fotos/escritorio.jpg" alt="Escritório">
+      <img src="/Fotos/fotografia.jpg" alt="Fotografia">
+      <img src="/Fotos/anuario.jpg" alt="Anuário">
+      <img src="/Fotos/vaqueira.jpg" alt="Retrato">
+    </section>
+
+    <section id="home" class="hero">
+      <h2>Bem-vindo ao meu portfólio!</h2>
+      <p>
+        Eu sou Larissa Montano, estudante de Engenharia da Computação e apaixonada por tecnologia e empreendedorismo.
+        Aqui você vai encontrar um pouco de tudo: minha trajetória, projetos que desenvolvi, experiências profissionais e
+        cursos que fazem parte do meu caminho.
+      </p>
+    </section>
+
+    <p class="cards-intro">
+      Explore as seções abaixo e descubra mais sobre cada etapa dessa jornada!
+    </p>
+
+    <section class="cards">
+      <a href="#apresentacao" class="card">
+        <div class="card-thumb"><img src="/Fotos/neve.jpg" alt="Apresentação"></div>
+        <p>Conheça um pouco mais sobre mim e minha jornada.</p>
+      </a>
+
+      <a href="#experiencia" class="card">
+        <div class="card-thumb"><img src="/Fotos/escritorio.jpg" alt="Experiência Profissional"></div>
+        <p>Veja onde atuo e o que desenvolvi até aqui.</p>
+      </a>
+
+      <a href="#projetos" class="card">
+        <div class="card-thumb"><img src="/Fotos/codigo.jpg" alt="Projetos Acadêmicos"></div>
+        <p>Explore meus trabalhos acadêmicos.</p>
+      </a>
+
+    
+
+      <a href="#contatos" class="card">
+        <div class="card-thumb"><img src="/Fotos/whatsapp.jpg" alt="Contato"></div>
+        <p>Vamos conversar? Me envie uma mensagem.</p>
+      </a>
+    </section>
+
+    <!-- Apresentação (resumo)  -->
+         <section id="apresentacao" class="about">
+      <div class="about__media">
+        <img src="/Fotos/escritorio.jpg" alt="Foto de Larissa Montano" loading="lazy">
+      </div>
+
+      <div class="about__text">
+        <p class="about__eyebrow">Apresentação</p>
+        <h2 class="about__title">Olá, eu sou <span>Larissa Montano</span></h2>
+
+        <p class="about__p">
+          Estudante de Engenharia da Computação, apaixonada por tecnologia e empreendedorismo.
+          Atuo como gerente administrativa no setor náutico e também toco uma loja de moda.
+        </p>
+
+        <div class="about__actions">
+          <a href="apresentacao.html" class="btn btn--primary">Ver mais</a>
+          <div class="about__social">
+            <a href="https://www.linkedin.com/in/larissa-montano-994b97278/" target="_blank" rel="noopener" aria-label="LinkedIn">🔗</a>
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub">💻</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos (resumo)  -->
+    <section id="projetos" class="proj">
+      <header class="proj-head">
+        <h2>Projetos Acadêmicos</h2>
+        <p class="proj-intro">
+          Destaque para a maquete residencial (1º lugar geral), exercícios em C++ e eletrônica (ponte H).
+        </p>
+      </header>
+
+      <article class="proj-card">
+        <h3 class="proj-title">Projeto da Casa — 1º Lugar</h3>
+        <ul class="proj-meta">
+          <li class="badge">Maquete</li>
+          <li class="badge">Elétrica funcional</li>
+          <li class="badge">MDF + Acrílico</li>
+        </ul>
+        <p class="proj-desc">
+          Construção detalhada, elétrica em paralelo e vídeo de apresentação do resultado.
+        </p>
+        <a class="btn btn--ghost" href="projetos.html">Ver mais projetos</a>
+      </article>
+    </section>
+
+    <!--  Experiência (resumo)  -->
+    <section id="experiencia" class="experiencia">
+      <h2>Experiência Profissional</h2>
+
+      <article class="exp-card">
+        <h3>Hunter Passeios de Lancha — Gerente Administrativa</h3>
+        <p>Gestão de atendimento, equipe, caixa e apoio em marketing.</p>
+      </article>
+
+      <article class="exp-card">
+        <h3>Supervaidosa — Pré-vendas</h3>
+        <p>Atendimento online, catálogos e suporte às vendedoras.</p>
+      </article>
+
+      <article class="exp-card">
+        <h3>Zaya — Loja de Moda (Fundadora)</h3>
+        <p>Criação da marca, fornecedores, operação de loja e Instagram.</p>
+      </article>
+
+      <a class="btn btn--ghost" href="experiencia.html">Ver detalhes</a>
+    </section>
+
+    <!--  Contatos  -->
+    <section id="contatos" class="contatos">
+      <h2>Entre em Contato</h2>
+      <p class="intro">Prefere que eu entre em contato com você? Preencha abaixo:</p>
+<form id="form-contato" novalidate>
+  <label for="nome">Nome:</label>
+  <input type="text" id="nome" name="nome" placeholder="Seu nome completo" autocomplete="name" required>
+  <small class="erro"></small>
+
+  <label for="email">E-mail:</label>
+  <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+  <small class="erro"></small>
+
+  <label for="mensagem">Mensagem:</label>
+  <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+  <small class="erro"></small>
+
+  <button type="submit" class="btn btn--primary">Enviar</button>
+</form>
+
+<p id="sucesso" style="display:none; margin-top:14px; font-weight:600;">
+  ✅ Sua mensagem foi enviada com sucesso!
+</p>
+
+    </section>
+
+  </main>
+ <footer>
+    <p>© 2025 Larissa Montano</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
